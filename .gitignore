@@ -1,0 +1,11 @@
+# MATLAB editor and generated state
+*.asv
+*.mex*
+*.mat
+
+# Example outputs and local figures
+output/
+figures/
+
+# Archive copies of tracked source
+*.zip

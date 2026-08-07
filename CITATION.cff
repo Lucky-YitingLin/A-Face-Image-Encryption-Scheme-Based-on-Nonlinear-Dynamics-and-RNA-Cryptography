@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this research implementation, please cite the accompanying paper."
+title: "A Face Image Encryption Scheme Based on Nonlinear Dynamics and RNA Cryptography"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Cheng
+    given-names: Xiyuan
+  - family-names: Cheng
+    given-names: Tiancong
+  - family-names: Yang
+    given-names: Xinyu
+  - family-names: Cheng
+    given-names: Wenbin
+  - family-names: Lin
+    given-names: Yiting
+references:
+  - type: article
+    authors:
+      - family-names: Cheng
+        given-names: Xiyuan
+      - family-names: Cheng
+        given-names: Tiancong
+      - family-names: Yang
+        given-names: Xinyu
+      - family-names: Cheng
+        given-names: Wenbin
+      - family-names: Lin
+        given-names: Yiting
+    title: "A Face Image Encryption Scheme Based on Nonlinear Dynamics and RNA Cryptography"
+    journal: Cryptography
+    year: 2025
+    volume: 9
+    issue: 3
+    article: 57
+    doi: 10.3390/cryptography9030057
